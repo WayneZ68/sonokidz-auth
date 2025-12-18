@@ -1,0 +1,17 @@
+  <!DOCTYPE html>
+  <html>
+  <head>
+      <title>SonoKidZ Auth</title>
+      <script>
+          var params = window.location.search;
+          window.location.href = 'sonokidz://callback' + params;
+      </script>
+  </head>
+  <body>
+      <p>Redirecting to SonoKidZ...</p>
+      <p>If nothing happens, <a id="link">click here</a></p>
+      <script>
+          document.getElementById('link').href = 'sonokidz://callback' + window.location.search;
+      </script>
+  </body>
+  </html>
